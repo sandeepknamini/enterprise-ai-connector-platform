@@ -6,9 +6,9 @@ Sandeep Namini · December 28, 2026
 
 Hi, I’m Sandeep. This is a working lab version of an enterprise platform for AI connectors (MCP). Six governed connectors let Claude answer questions from ten business systems, with the identity checks, approvals, monitoring and evidence that an enterprise will ask for. The video shows it in under ten minutes, on my own screen and with live test accounts. Below it are the design, the security model, the operations and what is still open.
 
-https://github.com/user-attachments/assets/d4c5a080-f0a0-4796-bda6-e147e48c6ccc
+https://github.com/user-attachments/assets/cd1bd82c-200e-4a35-96fd-548f834c5051
 
-**9:39 minutes, with captions. The player starts without sound: select the speaker to hear the voice.** Recorded on my screen on December 28 between 3:30 and 4:20 AM. The scenes are not in the order of the clock. A few private details are covered. If the player does not start, reload the page or [download the film in full size](https://github.com/sandeepknamini/enterprise-ai-connector-platform/raw/main/video/enterprise-ai-connector-platform.mp4) (36 MB).
+**9:39 minutes, with captions. The player starts without sound: select the speaker to hear the voice.** Recorded on my screen on December 28 between 3:30 and 4:20 AM. The scenes are not in the order of the clock. A few private details are covered. If you come back to this page later and the video does not start, reload the page: GitHub ends its video links after five minutes. You can also [download the film in full size](https://github.com/sandeepknamini/enterprise-ai-connector-platform/raw/main/video/enterprise-ai-connector-platform.mp4) (35 MB).
 
 | Time | Part | Time | Part | Time | Part |
 | --- | --- | --- | --- | --- | --- |
@@ -128,7 +128,7 @@ The left column lists eight duties of a team that owns AI connectors. The middle
 | **OAuth, scopes, token checks, rotation and secrets, with the permissions of the source kept** | Passkey sign-in at Okta, tokens of five minutes, keys with few rights. Eight keys still need an end date. In Salesforce, salespeople read as themselves | [6](#6--security-and-governance) |
 | **Clear tools and schemas, reading apart from writing, approval for changes** | 45 tools with closed inputs. AI apps can only read. A change is a proposal for a second person and counts once | [3](#3--decisions-and-trade-offs), [6](#6--security-and-governance) |
 | **Tests and observability: contracts, rights, latency, recovery, dependencies** | 1,217 tests, 484 attacks, six dashboards, 22 tested alarms, and drills under traffic with their results | [7](#7--observability-and-operations), [8](#8--quality) |
-| **Repositories, hosting, secrets and SSO for the builder program, data into central reporting** | 20 repositories, mostly Python, with TypeScript for the public door. Templates for the next connector, Okta as code, OpenTelemetry into one place | [9](#9--delivery), [10](#10--code-and-github) |
+| **Repositories, hosting, secrets and SSO for teams that build their own connectors, data into central reporting** | 20 repositories, mostly Python, with TypeScript for the public door. Templates for the next connector, Okta as code, OpenTelemetry into one place | [9](#9--delivery), [10](#10--code-and-github) |
 | **Releases, rollback, incidents and on-call, and a watch on MCP, Claude and vendors** | A signed build, a rehearsed upgrade and rollback, a broken update that rolled itself back, and a list of vendor changes for the next 90 days | [7](#7--observability-and-operations), [9](#9--delivery) |
 
 > [!NOTE]

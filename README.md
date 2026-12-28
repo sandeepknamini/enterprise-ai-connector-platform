@@ -6,9 +6,9 @@ Sandeep Namini · December 28, 2026
 
 Hi, I’m Sandeep. This is a working lab version of an enterprise platform for AI connectors (MCP). Six governed connectors let Claude answer questions from ten business systems, with the identity checks, approvals, monitoring and evidence that an enterprise will ask for. The video shows it in under ten minutes, on my own screen and with live test accounts. Below it are the design, the security model, the operations and what is still open.
 
-https://github.com/user-attachments/assets/71508df0-4caa-4419-befe-9e84573b011e
+<video src="https://github.com/user-attachments/assets/d4c5a080-f0a0-4796-bda6-e147e48c6ccc" controls></video>
 
-**9:39 minutes, with captions. The player starts without sound: select the speaker to hear the voice.** Recorded on my screen on December 28 between 3:30 and 4:20 AM. The scenes are not in the order of the clock. A few private details are covered. If the player does not start, [download the film in full size](https://github.com/sandeepknamini/enterprise-ai-connector-platform/raw/main/video/enterprise-ai-connector-platform.mp4) (36 MB).
+**9:39 minutes, with captions. The player starts without sound: select the speaker to hear the voice.** Recorded on my screen on December 28 between 3:30 and 4:20 AM. The scenes are not in the order of the clock. A few private details are covered. If the player does not start, reload the page or [download the film in full size](https://github.com/sandeepknamini/enterprise-ai-connector-platform/raw/main/video/enterprise-ai-connector-platform.mp4) (36 MB).
 
 | Time | Part | Time | Part | Time | Part |
 | --- | --- | --- | --- | --- | --- |
